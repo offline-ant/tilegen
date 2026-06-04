@@ -1,0 +1,41 @@
+{
+  "id": "landmark_marker",
+  "outline": "#211914",
+  "palette": {
+    "stone": "#aaa99d",
+    "stone_light": "#d2cdb8",
+    "stone_dark": "#686961",
+    "gem": "#6df8e6"
+  },
+  "parts": [
+    {
+      "type": "cuboid",
+      "color": "stone_dark",
+      "pos": [0.0, 0.0, 0.12],
+      "size": [0.82, 0.82, 0.24],
+      "material": "plain_stone"
+    },
+    {
+      "type": "cuboid",
+      "color": "stone",
+      "pos": [0.0, 0.0, 0.58],
+      "size": [0.48, 0.48, 0.92],
+      "material": "plain_stone"
+    },
+    {
+      "type": "cuboid",
+      "color": "stone_light",
+      "pos": [0.0, 0.0, 1.10],
+      "size": [0.58, 0.58, 0.18],
+      "material": "plain_stone",
+      "light": 1.08
+    },
+    {
+      "type": "cuboid",
+      "color": "gem",
+      "pos": [0.0, -0.18, 1.28],
+      "size": [0.20, 0.20, 0.20],
+      "emission": 0.35
+    }
+  ]
+}
